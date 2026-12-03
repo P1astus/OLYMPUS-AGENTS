@@ -1,0 +1,57 @@
+{
+    "arrivalAirportCategories": null,
+    "fares": [
+        {
+            "outbound": {
+                "departureAirport": {
+                    "countryName": "Netherlands",
+                    "iataCode": "EIN",
+                    "name": "Eindhoven",
+                    "seoName": "eindhoven",
+                    "city": {
+                        "code": "EINDHOVEN",
+                        "countryCode": "nl",
+                        "name": "Eindhoven"
+                    }
+                },
+                "arrivalAirport": {
+                    "countryName": "Poland",
+                    "iataCode": "KRK",
+                    "name": "Krakow",
+                    "seoName": "krakow",
+                    "city": {
+                        "code": "KRAKOW",
+                        "countryCode": "pl",
+                        "name": "Krakow"
+                    }
+                },
+                "departureDate": "2026-12-31T14:10:00",
+                "arrivalDate": "2026-12-31T16:00:00",
+                "price": {
+                    "value": 40.99,
+                    "valueMainUnit": "40",
+                    "valueFractionalUnit": "99",
+                    "currencyCode": "EUR",
+                    "currencySymbol": "\u20ac"
+                },
+                "flightKey": "FR~  43~ ~~EIN~12/31/2026 14:10~KRK~12/31/2026 16:00~~",
+                "flightNumber": "FR43",
+                "previousPrice": null,
+                "priceUpdated": 1796035751000
+            },
+            "summary": {
+                "price": {
+                    "value": 40.99,
+                    "valueMainUnit": "40",
+                    "valueFractionalUnit": "99",
+                    "currencyCode": "EUR",
+                    "currencySymbol": "\u20ac"
+                },
+                "previousPrice": null,
+                "newRoute": false
+            }
+        }
+    ],
+    "nextPage": null,
+    "size": 1
+}

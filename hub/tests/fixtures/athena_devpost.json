@@ -1,0 +1,7 @@
+{"hackathons": [
+ {"title": "Kiroween 2026", "url": "https://kiroween.devpost.com/", "displayed_location": {"icon": "globe", "location": "Online"}, "submission_period_dates": "Oct 30 - Dec 04, 2026", "themes": [{"id": 6, "name": "Machine Learning/AI"}], "organization_name": "Kiro"},
+ {"title": "Cross Year Hack", "url": "https://crossyear.devpost.com/", "displayed_location": {"icon": "pin", "location": "Berlin, Germany"}, "submission_period_dates": "Dec 01, 2026 - Jan 15, 2027", "themes": [], "organization_name": "Acme"},
+ {"title": "Short Range Hack", "url": "https://short.devpost.com/", "displayed_location": {"icon": "pin", "location": "Amsterdam, Netherlands"}, "submission_period_dates": "Nov 28 - 30, 2026", "themes": []},
+ {"title": "New York Hack", "url": "https://nyc.devpost.com/", "displayed_location": {"icon": "pin", "location": "New York, NY"}, "submission_period_dates": "Dec 01 - Dec 20, 2026", "themes": []},
+ {"title": "Broken Dates", "url": "https://broken.devpost.com/", "displayed_location": {"icon": "globe", "location": "Online"}, "submission_period_dates": "soon", "themes": []}
+]}

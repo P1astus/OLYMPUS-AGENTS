@@ -1,0 +1,70 @@
+{
+  "outbound": {
+    "fares": [
+      {
+        "day": "2026-12-16",
+        "arrivalDate": null,
+        "departureDate": null,
+        "price": null,
+        "soldOut": false,
+        "unavailable": true
+      },
+      {
+        "day": "2026-12-18",
+        "arrivalDate": "2026-12-18T23:50:00",
+        "departureDate": "2026-12-18T21:50:00",
+        "price": {
+          "value": 282.99,
+          "valueMainUnit": "282",
+          "valueFractionalUnit": "99",
+          "currencyCode": "EUR",
+          "currencySymbol": "€"
+        },
+        "soldOut": false,
+        "unavailable": false
+      },
+      {
+        "day": "2026-12-19",
+        "arrivalDate": "2026-12-19T23:35:00",
+        "departureDate": "2026-12-19T21:35:00",
+        "price": {
+          "value": 209.96,
+          "valueMainUnit": "209",
+          "valueFractionalUnit": "96",
+          "currencyCode": "EUR",
+          "currencySymbol": "€"
+        },
+        "soldOut": false,
+        "unavailable": false
+      },
+      {
+        "day": "2026-12-20",
+        "arrivalDate": "2026-12-20T19:05:00",
+        "departureDate": "2026-12-20T17:05:00",
+        "price": {
+          "value": 220.22,
+          "valueMainUnit": "220",
+          "valueFractionalUnit": "22",
+          "currencyCode": "EUR",
+          "currencySymbol": "€"
+        },
+        "soldOut": false,
+        "unavailable": false
+      },
+      {
+        "day": "2026-12-21",
+        "arrivalDate": "2026-12-21T11:05:00",
+        "departureDate": "2026-12-21T09:05:00",
+        "price": {
+          "value": 198.62,
+          "valueMainUnit": "198",
+          "valueFractionalUnit": "62",
+          "currencyCode": "EUR",
+          "currencySymbol": "€"
+        },
+        "soldOut": false,
+        "unavailable": false
+      }
+    ]
+  }
+}

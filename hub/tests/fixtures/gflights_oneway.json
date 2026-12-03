@@ -1,0 +1,308 @@
+{
+  "best_flights": [
+    {
+      "price": 224,
+      "total_duration": 110,
+      "flights": [
+        {
+          "airline": "Ryanair",
+          "flight_number": "FR 5891",
+          "duration": 110,
+          "departure_airport": {
+            "id": "EIN",
+            "time": "2026-12-20 19:30"
+          },
+          "arrival_airport": {
+            "id": "KRK",
+            "time": "2026-12-20 21:20"
+          }
+        }
+      ]
+    },
+    {
+      "price": 236,
+      "total_duration": 200,
+      "flights": [
+        {
+          "airline": "Lufthansa",
+          "flight_number": "LH 1987",
+          "duration": 60,
+          "departure_airport": {
+            "id": "CGN",
+            "time": "2026-12-20 20:20"
+          },
+          "arrival_airport": {
+            "id": "MUC",
+            "time": "2026-12-20 21:20"
+          }
+        },
+        {
+          "airline": "Lufthansa",
+          "flight_number": "LH 1626",
+          "duration": 85,
+          "departure_airport": {
+            "id": "MUC",
+            "time": "2026-12-20 22:15"
+          },
+          "arrival_airport": {
+            "id": "KRK",
+            "time": "2026-12-20 23:40"
+          }
+        }
+      ],
+      "layovers": [
+        {
+          "id": "MUC",
+          "duration": 55
+        }
+      ]
+    },
+    {
+      "price": 259,
+      "total_duration": 110,
+      "flights": [
+        {
+          "airline": "Ryanair",
+          "flight_number": "FR 43",
+          "duration": 110,
+          "departure_airport": {
+            "id": "EIN",
+            "time": "2026-12-20 14:20"
+          },
+          "arrival_airport": {
+            "id": "KRK",
+            "time": "2026-12-20 16:10"
+          }
+        }
+      ]
+    }
+  ],
+  "other_flights": [
+    {
+      "price": 221,
+      "total_duration": 120,
+      "flights": [
+        {
+          "airline": "Ryanair",
+          "flight_number": "FR 4934",
+          "duration": 120,
+          "departure_airport": {
+            "id": "CRL",
+            "time": "2026-12-20 17:05"
+          },
+          "arrival_airport": {
+            "id": "KRK",
+            "time": "2026-12-20 19:05"
+          }
+        }
+      ]
+    },
+    {
+      "price": 229,
+      "total_duration": 1155,
+      "flights": [
+        {
+          "airline": "Eurowings",
+          "flight_number": "EW 756",
+          "duration": 85,
+          "departure_airport": {
+            "id": "CGN",
+            "time": "2026-12-20 18:45"
+          },
+          "arrival_airport": {
+            "id": "VIE",
+            "time": "2026-12-20 20:10"
+          }
+        },
+        {
+          "airline": "Austrian",
+          "flight_number": "OS 679",
+          "duration": 60,
+          "departure_airport": {
+            "id": "VIE",
+            "time": "2026-12-21 13:00"
+          },
+          "arrival_airport": {
+            "id": "KRK",
+            "time": "2026-12-21 14:00"
+          }
+        }
+      ],
+      "layovers": [
+        {
+          "id": "VIE",
+          "duration": 1010
+        }
+      ]
+    },
+    {
+      "price": 260,
+      "total_duration": 1060,
+      "flights": [
+        {
+          "airline": "Austrian",
+          "flight_number": "OS 250",
+          "duration": 90,
+          "departure_airport": {
+            "id": "CGN",
+            "time": "2026-12-20 20:20"
+          },
+          "arrival_airport": {
+            "id": "VIE",
+            "time": "2026-12-20 21:50"
+          }
+        },
+        {
+          "airline": "Austrian",
+          "flight_number": "OS 679",
+          "duration": 60,
+          "departure_airport": {
+            "id": "VIE",
+            "time": "2026-12-21 13:00"
+          },
+          "arrival_airport": {
+            "id": "KRK",
+            "time": "2026-12-21 14:00"
+          }
+        }
+      ],
+      "layovers": [
+        {
+          "id": "VIE",
+          "duration": 910
+        }
+      ]
+    },
+    {
+      "price": 345,
+      "total_duration": 210,
+      "flights": [
+        {
+          "airline": "Lufthansa",
+          "flight_number": "LH 1973",
+          "duration": 60,
+          "departure_airport": {
+            "id": "CGN",
+            "time": "2026-12-20 09:20"
+          },
+          "arrival_airport": {
+            "id": "MUC",
+            "time": "2026-12-20 10:20"
+          }
+        },
+        {
+          "airline": "Lufthansa",
+          "flight_number": "LH 1622",
+          "duration": 85,
+          "departure_airport": {
+            "id": "MUC",
+            "time": "2026-12-20 11:25"
+          },
+          "arrival_airport": {
+            "id": "KRK",
+            "time": "2026-12-20 12:50"
+          }
+        }
+      ],
+      "layovers": [
+        {
+          "id": "MUC",
+          "duration": 65
+        }
+      ]
+    },
+    {
+      "price": 381,
+      "total_duration": 440,
+      "flights": [
+        {
+          "airline": "KLM",
+          "flight_number": "KL 316",
+          "duration": 105,
+          "departure_airport": {
+            "id": "EIN",
+            "time": "2026-12-20 06:25"
+          },
+          "arrival_airport": {
+            "id": "AMS",
+            "time": "2026-12-20 08:10"
+          }
+        },
+        {
+          "airline": "KLM",
+          "flight_number": "KL 1325",
+          "duration": 115,
+          "departure_airport": {
+            "id": "AMS",
+            "time": "2026-12-20 11:50"
+          },
+          "arrival_airport": {
+            "id": "KRK",
+            "time": "2026-12-20 13:45"
+          }
+        }
+      ],
+      "layovers": [
+        {
+          "id": "AMS",
+          "duration": 220
+        }
+      ]
+    },
+    {
+      "price": 1374,
+      "total_duration": 280,
+      "flights": [
+        {
+          "airline": "Lufthansa",
+          "flight_number": "LH 1973",
+          "duration": 60,
+          "departure_airport": {
+            "id": "CGN",
+            "time": "2026-12-20 09:20"
+          },
+          "arrival_airport": {
+            "id": "MUC",
+            "time": "2026-12-20 10:20"
+          }
+        },
+        {
+          "airline": "Austrian",
+          "flight_number": "OS 184",
+          "duration": 65,
+          "departure_airport": {
+            "id": "MUC",
+            "time": "2026-12-20 11:30"
+          },
+          "arrival_airport": {
+            "id": "VIE",
+            "time": "2026-12-20 12:35"
+          }
+        },
+        {
+          "airline": "Austrian",
+          "flight_number": "OS 679",
+          "duration": 60,
+          "departure_airport": {
+            "id": "VIE",
+            "time": "2026-12-20 13:00"
+          },
+          "arrival_airport": {
+            "id": "KRK",
+            "time": "2026-12-20 14:00"
+          }
+        }
+      ],
+      "layovers": [
+        {
+          "id": "MUC",
+          "duration": 70
+        },
+        {
+          "id": "VIE",
+          "duration": 25
+        }
+      ]
+    }
+  ]
+}

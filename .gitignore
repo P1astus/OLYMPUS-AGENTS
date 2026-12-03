@@ -1,0 +1,17 @@
+.env
+*.db
+*.db-*
+.venv/
+__pycache__/
+node_modules/
+app/dist/
+hub/data/
+hub/logs/
+.DS_Store
+
+# Local env variants (keep the example)
+.env.*
+!.env.example
+hub/.env.*
+!hub/.env.example
+*.map

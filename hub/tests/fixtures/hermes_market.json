@@ -1,0 +1,36 @@
+{
+  "quotes": {
+    "NQ=F": {"regularMarketPrice": 20084, "regularMarketPreviousClose": 20000, "currency": "USD"},
+    "ES=F": {"regularMarketPrice": 6000, "regularMarketPreviousClose": 6000, "currency": "USD"},
+    "YM=F": {"regularMarketPrice": 39900, "regularMarketPreviousClose": 40000, "currency": "USD"},
+    "^STOXX50E": {"regularMarketPrice": 5200, "regularMarketPreviousClose": 5000, "currency": "EUR"},
+    "AMD": {
+      "longName": "Advanced Micro Devices", "currency": "USD",
+      "regularMarketPrice": 110, "regularMarketPreviousClose": 100,
+      "preMarketPrice": 108, "preMarketChange": 8, "postMarketPrice": 111
+    },
+    "TSLA": {
+      "longName": "Tesla", "currency": "USD",
+      "regularMarketPrice": 98, "regularMarketPreviousClose": 100
+    },
+    "NVDA": {
+      "longName": "NVIDIA", "currency": "USD",
+      "regularMarketPrice": 100, "regularMarketPreviousClose": 100,
+      "preMarketPrice": 93, "preMarketChangePercent": -7
+    },
+    "ORCL": {"regularMarketPrice": 104.999, "regularMarketPreviousClose": 100}
+  },
+  "history": {"TSLA": [100, 98]},
+  "earnings": {"AMD": ["2026-11-29", "2026-12-02", "2026-12-07", "2026-12-08"]},
+  "tickers": {"0": {"ticker": "AMD", "cik_str": 2488, "title": "Advanced Micro Devices Inc"}},
+  "submissions": {
+    "filings": {
+      "recent": {
+        "form": ["4", "8-K", "10-Q", "10-K", "S-1", "10-K"],
+        "filingDate": ["2026-11-30", "2026-11-30", "2026-11-29", "2026-11-28", "2026-11-30", "2026-11-27"],
+        "accessionNumber": ["0000002488-26-000006", "0000002488-26-000005", "0000002488-26-000004", "0000002488-26-000003", "0000002488-26-000002", "0000002488-26-000001"],
+        "primaryDocument": ["form4.xml", "report.htm", "quarter.htm", "annual.htm", "s1.htm", "old.htm"]
+      }
+    }
+  }
+}

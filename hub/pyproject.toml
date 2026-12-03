@@ -1,0 +1,37 @@
+[project]
+name = "hub"
+version = "0.1.0"
+description = "Personal agent hub (LinkedIn agent first)"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.165.0",
+    "httpx>=0.29.0",
+    "icalendar>=7.3.2",
+    "jsonschema",
+    "langdetect>=1.0.9",
+    "openai-agents>=0.26.0",
+    "playwright>=1.48",
+    "pydantic-settings>=2.16.3",
+    "pywebpush>=2.5.0",
+    "recurring-ical-events>=3.8.2",
+    "sqlmodel>=0.0.50",
+    "sse-starlette>=3.7.1",
+    "tldextract>=5.4.0",
+    "uvicorn[standard]>=0.55.0",
+    "yfinance>=1.8.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
